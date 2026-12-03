@@ -7,7 +7,7 @@ LinkedIn: https://www.linkedin.com/in/mohammedasif-a7343533 | GitHub: https://gi
 AI Engineer | Applied AI Engineer | LLM Engineer | Forward Deployed Engineer | Solutions Engineer | AI Solutions Architect
 
 ## PROFESSIONAL SUMMARY
-AI engineering leader with 14+ years of software engineering experience and 6+ years leading engineering teams, including hands-on delivery of LLM training, generative AI products, Python platforms, and customer-facing enterprise solutions. At Turing, led teams of up to 70 engineers across supervised fine-tuning (SFT), RLHF, DPO, reward modeling, evaluation, RAG, and model serving for tier-1 AI labs and Fortune 500 clients. At 32 Health, led engineering for an on-device AI assistant used on live support calls. Strong at translating ambiguous business problems into production systems, partnering with customers and stakeholders, and shipping reliable AI products with measurable gains in quality, latency, delivery speed, and cost.
+AI engineering leader with 14+ years of software engineering experience and 6+ years leading engineering teams, including hands-on delivery of LLM training, generative AI products, Python platforms, and customer-facing enterprise solutions. At Turing, led teams of up to 70 engineers across supervised fine-tuning (SFT), RLHF, DPO, reward modeling, evaluation, RAG, and model serving for tier-1 AI labs and Fortune 500 clients. At 32 Health, led the V2 release of the LightSpun claims and adjudication modules for FDB, one of its largest clients, through to top production with zero incidents. Strong at translating ambiguous business problems into production systems, partnering with customers and stakeholders, and shipping reliable AI products with measurable gains in quality, latency, delivery speed, and cost.
 
 ## CORE COMPETENCIES
 Generative AI and LLMs: SFT, RLHF, DPO, PEFT, LoRA, QLoRA, reward modeling, preference data, prompt engineering, structured outputs, tool use, function calling, safety, red teaming
@@ -20,14 +20,14 @@ Customer and Leadership: technical discovery, customer workshops, solution archi
 
 ## PROFESSIONAL EXPERIENCE
 
-### Engineering Manager — AI (On-Device Assistant for Live Support Calls)
-32 Health, Inc. (project LightSpun) via Remunance Services | Bengaluru | July 2026 - November 2026
-- Owned the engineering workstream for an on-device AI assistant used on live support calls: streaming speech-to-text, speaker diarization, and LLM-generated tips, delivered as a macOS app with a local FastAPI server and a Chrome extension.
-- Integrated the assistant into the client's working systems - Jira, Slack, Gmail and Calendar - and shipped a read-only developer CLI over the client's database so engineers could query it without direct access.
-- Built the evaluation loop around it: grading assistant tips against noisy real transcripts, and repairing misheard domain terms (adjudication, eligibility, claims) before they reached the model.
-- Ran the rollout embedded in the client's delivery: daily standups, code review, on-call for the client-side services, and release and deployment sign-off.
+### Engineering Manager — Claims and Adjudication (LightSpun Platform)
+32 Health, Inc. via Remunance Services | Bengaluru | July 2026 - December 2026
+- Led the team delivering the V2 release of all LightSpun platform modules for FDB, one of 32 Health's largest clients, and shipped it to top production with zero incidents.
+- Worked on the claims and adjudication engine - the core of the platform - covering claims processing, member eligibility, adjudication, provider networks, plan management, and billing for US health-plan clients.
+- Ran the release across every module and environment in the ladder (V1, V2, V3, through UAT, preprod and prod), with scope, review, and sign-off tracked through Jira, Slack, and Confluence.
+- Built the internal tooling around that work: Python services and a local macOS assistant that reads the platform's Jira, Slack, and Confluence, indexes the claims codebase, and turns live engineering calls into actionable tasks.
 
-Technologies: Python, FastAPI, Node.js, TypeScript, Swift, macOS, Chrome extensions, MLX, sherpa-onnx, Jira and Slack APIs, LLM APIs, local speech-to-text
+Technologies: Python, FastAPI, Node.js, TypeScript, Swift, MLX, sherpa-onnx, Jira and Slack APIs, Confluence API
 
 ### Engineering Manager — AI (LLM Training and Generative AI Products)
 Turing | Bangalore / Remote | November 2024 – May 2026
@@ -85,8 +85,8 @@ Sportskeeda | Bangalore | September 2014 – September 2016
 
 ## SELECTED AI AND SOFTWARE PROJECTS
 
-### Sidekick — On-Device AI Assistant for Live Calls
-- Built a macOS menu-bar app with a local FastAPI server and Chrome extension that answers live support calls in real time: streaming speech-to-text, speaker identification, and locally served LLM tips, with every write action requiring an explicit confirmation.
+### Sidekick — Internal Engineering Assistant (32 Health / LightSpun)
+- Built a macOS menu-bar app with a local FastAPI server and Chrome extension that reads the LightSpun codebase, Jira, Slack, and Confluence, and answers live engineering calls in real time: streaming speech-to-text, speaker identification, and locally served LLM tips, with every write action requiring an explicit confirmation.
 - Wired it to the engineer's working systems - Jira tasks, Slack posts, Gmail and Calendar - and to a local task, project and session store, so a task opened in the assistant instead of a browser tab.
 - Designed the knowledge layer to stay on the machine: source code, docs, tickets and call transcripts indexed locally, with the default answer produced by an on-disk model.
 
