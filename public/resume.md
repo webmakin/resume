@@ -90,15 +90,6 @@ Sportskeeda | Bangalore | September 2014 – September 2016
 - Wired it to the engineer's working systems - Jira tasks, Slack posts, Gmail and Calendar - and to a local task, project and session store, so a task opened in the assistant instead of a browser tab.
 - Designed the knowledge layer to stay on the machine: source code, docs, tickets and call transcripts indexed locally, with the default answer produced by an on-disk model.
 
-### AI-Powered Interview Platform
-- Built an AI-powered interview platform for real-time candidate evaluation, question generation, behavioral analysis, multimodal signals, anti-cheating detection, embedding-similarity ranking, and ATS-ready summaries with structured JSON output.
-- Designed the product around low-latency voice and text interactions, evaluation signals, and practical user workflows.
-
-### SidekickAce — Real-Time AI Interview Copilot
-- Built a customer-facing interview copilot with Expo/React Native, Node.js, Express, TypeScript, MongoDB Atlas, Deepgram streaming speech-to-text, speaker diarization, LLM-generated keyword cues, and AWS Lambda/API Gateway/CloudFront infrastructure managed with Terraform.
-- Designed an end-to-end voice-to-insight pipeline: microphone capture, WebSocket streaming, interim/final transcript handling, speaker attribution, conversation history, question synthesis, cue generation, caching, and graceful fallbacks.
-- Added latency, privacy, quota, and observability considerations for an AI product that operates during live customer workflows.
-
 ### LLM Evaluation and Alignment Toolkit
 - Built an internal Python toolkit using Hugging Face, OpenAI APIs, and RLHF workflows to benchmark helpfulness, safety, instruction following, and domain accuracy across 10+ client model-training engagements.
 - Integrated human-in-the-loop preference collection and automated scoring, halving annotation turnaround time while maintaining inter-annotator agreement above 85%.
